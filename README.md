@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # flutter_application_weather
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Weather_App_Project
+Weather app built with Flutter, Riverpod, and OpenWeatherMap API
+>>>>>>> 4170a6a48a95ebe9fab296fb133fa0bb5a682a44
